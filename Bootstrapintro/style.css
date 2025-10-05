@@ -1,0 +1,10 @@
+.container{
+background-color: blueviolet;
+}
+.container-fluid{
+    background-color:aqua;
+}
+div{
+    height: 300px;
+    color: black;
+}
